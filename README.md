@@ -1,6 +1,10 @@
-# Graphiti Lens
+<h1 align="center">Graphiti Lens</h1>
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23502953.svg)](https://doi.org/10.5281/zenodo.23502953)
+<p align="center">
+  <a href="https://doi.org/10.5281/zenodo.23502953"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.23502953.svg" alt="DOI"></a>
+</p>
+
+<p align="center"><b>Read-only explorer for the Graphiti temporal knowledge graph.</b></p>
 
 A read-only explorer for the Graphiti temporal knowledge graph in `neo4j-graphiti`.
 Nothing off-the-shelf understands Graphiti's bitemporal edges, so this does.
@@ -153,3 +157,7 @@ colour-vision-deficient viewing.
 - New Cypher recipe: append to `SNIPPETS` in `app.js`.
 - Node budget: `DEFAULT_NODE_BUDGET` in `server.py` (hard cap 8000). Above ~4000
   nodes on screen the force layout is the bottleneck, not the renderer.
+
+---
+
+Built by [Alex Bouchard](https://github.com/abouchard11) at [MidnightDev](https://midnightdev.dev) · [Work with me](https://midnightdev.dev/services)
